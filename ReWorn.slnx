@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Adapters/">
+    <Project Path="Adapters/ReWorn.Adapters.Azure.Blob/ReWorn.Adapters.Azure.Blob.csproj" />
+    <Project Path="Adapters/ReWorn.Adapters.FastEndpoint/ReWorn.Adapters.FastEndpoint.csproj" />
+    <Project Path="Adapters/ReWorn.Adapters.PostgreSql/ReWorn.Adapters.PostgreSql.csproj" />
+  </Folder>
+  <Folder Name="/Common/">
+    <Project Path="Common/ReWorn.Common.EF/ReWorn.Common.EF.csproj" />
+    <Project Path="Common/ReWorn.Common/ReWorn.Common.csproj" />
+  </Folder>
+  <Project Path="ReWorn.Application/ReWorn.Application.csproj" />
+  <Project Path="ReWorn.Host/ReWorn.Host.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+global using Microsoft.AspNetCore.Identity;
+global using ReWorn.Application.Enum;
+global using ReWorn.Application.Models;
+global using ReWorn.Application.Ports.In.Account;
+global using ReWorn.Application.Ports.In.Admin;
+global using ReWorn.Application.Ports.In.Products;
+global using ReWorn.Application.Ports.In.Categories;
+global using ReWorn.Application.Ports.In.Offers;
+global using ReWorn.Application.Ports.In.Wishlist;
+global using ReWorn.Application.Ports.In.Notifications;
+global using ReWorn.Application.Ports.In.Conversations;
+global using ReWorn.Application.Ports.Out.Persistence.RepositoryContracts;
+global using ReWorn.Application.Ports.Out.Storage;
+global using ReWorn.Common.Models;
+global using ReWorn.Common.Results;

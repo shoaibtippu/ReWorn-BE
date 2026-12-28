@@ -1,0 +1,13 @@
+global using Microsoft.AspNetCore.Identity;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;
+global using ReWorn.Adapters.PostgreSql.Contexts;
+global using ReWorn.Adapters.PostgreSql.Repositories;
+global using ReWorn.Application.Enum;
+global using ReWorn.Application.Models;
+global using ReWorn.Application.Ports.Out.Persistence.RepositoryContracts;
+global using ReWorn.Common.Models;
+global using ReWorn.Common.Models.Traits;
+global using ReWorn.Common.Traits;
